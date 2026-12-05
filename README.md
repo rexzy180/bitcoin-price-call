@@ -1,8 +1,8 @@
 # Bitcoin Price Call: One Number, One Case
 
-[![make.fun](https://make.fun/c/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/badge.svg)](https://make.fun/c/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
-[![rank](https://make.fun/c/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/rank/rexzy180/bitcoin-price-call/badge.svg)](https://make.fun/c/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
-[![reward](https://make.fun/c/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/reward/badge.svg)](https://make.fun/c/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![make.fun · u-azazex-bitcoin-price-call-one-number-one-case-95e06b78](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![rank](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/rexzy180/bitcoin-price-call/rank.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![reward](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/rexzy180/bitcoin-price-call/reward.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
 
 A make.fun bounty entry: a program that writes one short BTC/USD forecast
 for 21:00 WIB (14:00 UTC) on 5 December 2026, plus a brief rationale, to
